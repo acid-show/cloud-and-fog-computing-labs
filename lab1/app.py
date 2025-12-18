@@ -19,17 +19,17 @@ HTML_TEMPLATE = """
     <style>
         body {
             font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            background: #f5f5f5;
+            background: #000000;
             margin: 0;
             padding: 0;
         }
         .wrapper {
-            max-width: 600px;
+            max-width: 800px;
             margin: 80px auto;
             background: white;
-            padding: 32px;
-            border-radius: 16px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            padding: 45px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8);
             text-align: center;
         }
         h1 {
@@ -37,15 +37,15 @@ HTML_TEMPLATE = """
         }
         .counter {
             font-size: 3rem;
-            font-weight: 700;
+            font-weight: 800;
             margin: 0.3em 0 0.8em;
         }
     </style>
 </head>
 <body>
 <div class="wrapper">
-    <h1>Мини-магазин</h1>
-    <p>Счётчик посещений:</p>
+    <h1>Лаб1</h1>
+    <p>количество обновлений:</p>
     <div class="counter">{{ count }}</div>
 </div>
 </body>
